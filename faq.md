@@ -8,7 +8,7 @@
 ### Q. 안드로이드의 경우, 구매 정보가 맞지 않는 것 같습니다.
 >안드로이드의 경우에는 기기 자체적으로 스토리지에 변경된 정보를 기록 하는 시간이 필요 한데 구매 완료 페이지에서 앱이용자가 Android Cookie sync delay 타임 이전에 앱종료를 하게 되면 구매 정보를 스토리지에 기록 하지 못하는 경우가 있습니다. 
 >위 사항 관련 하여 cookie sync를 개발자 측에서 직접 하시길 원하실 경우 고객 앱 내에 flush 함수 이용이 필요 합니다. 아래 링크 참조 바랍니다.
->https://developer.android.com/reference/android/webkit/CookieManager#flush()
+>[링크 참조](https://developer.android.com/reference/android/webkit/CookieManager#flush()
 
 ### Q. 하이브리드 연동 시 모바일웹 공통 스크립트 설치가 필요 한가요?
 > 해당 공통 스크립트 내에 송출 서버를 바라보는 경로가 포함 되어 있습니다.
