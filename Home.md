@@ -3,7 +3,6 @@
 
 ## 환경
  - 하이브리드 연동 스크립트 및 공통 스크립트 ECMAScript5 환경에 최적화 되어있습니다.
-    [ECMAScript5 브라우저 별 적용사항 확인](http://kangax.github.io/compat-table/es5/)
 
 ## 구성
  - 스크립트 종류 
